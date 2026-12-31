@@ -1,8 +1,6 @@
 module github.com/fclairamb/ftpserverlib
 
-go 1.21
-
-toolchain go1.22.2
+go 1.25.0
 
 require (
 	github.com/fclairamb/go-log v0.5.0
@@ -17,7 +15,7 @@ require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/go-logfmt/logfmt v0.5.1 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
